@@ -3,7 +3,7 @@
 
 int main()
 {
-    int num, i;
+    int num, i,result;
     unsigned long long factorial = 1;
 
     printf("Enter a number: ");
@@ -22,7 +22,7 @@ int main()
 
         printf("Factorial of %d = %llu", num, factorial);
     }
-
+        printf("the result is:  \n")
     return 0;
 }
 
